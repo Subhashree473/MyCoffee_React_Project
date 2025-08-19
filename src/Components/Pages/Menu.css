@@ -1,0 +1,19 @@
+.menu-img {
+  width: 400px;        
+  height: 400px;        
+  object-fit: cover;   
+  border-radius: 10px; 
+}
+
+.menu-container{
+    padding-left: 135px;
+    padding-right: 135px;
+}
+
+@media (max-width: 768px){
+    .menu-container{
+    padding-left: 10px;
+    padding-right: 10px;
+    /* color: #f5d7b5; */
+}
+}

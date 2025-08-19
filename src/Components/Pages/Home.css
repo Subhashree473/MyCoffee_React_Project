@@ -1,0 +1,146 @@
+/* .hero-section {
+  background-color: #4b1f1f;
+  min-height: 100vh;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.coffee-title {
+  font-size: 2.5rem;
+}
+
+.coffee-image {
+  max-width: 80%;
+}
+
+
+@media (max-width: 768px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-text {
+    align-items: center;
+  }
+} */
+
+.hero-section {
+  background: url("https://static.vecteezy.com/system/resources/thumbnails/024/795/261/small/ai-generated-ai-generative-morning-breakfast-coffee-cup-mug-with-plate-beans-abd-aroma-smoke-graphic-art-photo.jpg")
+    no-repeat center center/cover;
+  min-height: 90vh; 
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55); 
+}
+
+.hero-grid {
+  position: relative;
+  z-index: 2;
+}
+
+/* --------------------------------------------About---------------------------------------------- */
+.about-section {
+  padding: 60px 0;
+  background: linear-gradient(to bottom, #fff, #f3f3f3);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto;
+  height: 50vh;
+}
+
+.about-content {
+  text-align: center;
+}
+
+.about-content h2 {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.underline {
+  width: 60px;
+  height: 4px;
+  background: #f4a300;
+  margin: 0 auto 20px;
+  border-radius: 2px;
+}
+
+.about-content p {
+  color: #444;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.social-icons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.social-icons svg {
+  font-size: 22px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.social-icons svg:hover {
+  color: #f4a300;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .about-image img {
+    max-width: 300px;
+  }
+}
+
+/* -------------------------------MENU----------------------------------- */
+.Menu-Section{
+    background-color: #4b1f1f;
+}
+.menu_image {
+  width: 350px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+/* -----------------------------TESTIMONIALS------------------------ */
+.carousel-indicators [data-bs-target] {
+  background-color: orange !important;
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(52%) sepia(100%) saturate(500%) hue-rotate(2deg);
+}
+
